@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T14:26:13.344Z",
+  "updatedAt": "2026-11-30T20:26:12.234Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -33,19 +33,19 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Cubo de pollo",
-          "description": "c/guarnicion"
+          "name": "Canelones con salsa bolognesa",
+          "description": ""
         },
         "dieta": {
-          "name": "Bife",
-          "description": "c/guarnicion"
+          "name": "Pollo al horno",
+          "description": ""
         },
         "opcional1": {
-          "name": "Zapallito revuelto",
+          "name": "Tortilla de papas",
           "description": ""
         },
         "opcional2": {
-          "name": "",
+          "name": "Milanesa de soja",
           "description": ""
         }
       }
