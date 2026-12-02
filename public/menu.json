@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T20:26:12.234Z",
+  "updatedAt": "2026-12-02T14:41:18.317Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -54,19 +54,19 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Fucciles c/salsa bolognesa",
-          "description": ""
+          "name": "Suprema de pollo",
+          "description": "Con guarnicion"
         },
         "dieta": {
-          "name": "Pollo",
+          "name": "Bife",
           "description": "con guarnición"
         },
         "opcional1": {
-          "name": "Milanesa de soja",
+          "name": "Hamburguesa de lentejas",
           "description": ""
         },
         "opcional2": {
-          "name": "Empanada de jamon y queso",
+          "name": "",
           "description": ""
         }
       }
