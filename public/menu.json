@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:44:49.472Z",
+  "updatedAt": "2026-12-04T15:09:12.555Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -96,15 +96,15 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Tapa de asado a la parrilla",
+          "name": "Pizza (jamon, salame, tomate, morron, huevo, papas, rucula, cebolla)",
           "description": ""
         },
         "dieta": {
-          "name": "Pollo a la parrilla",
-          "description": ""
+          "name": "Bife",
+          "description": "con guarnicion"
         },
         "opcional1": {
-          "name": "Omelette capresse",
+          "name": "Papas a caballo",
           "description": ""
         },
         "opcional2": {
