@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:09:12.555Z",
+  "updatedAt": "2026-12-07T13:22:50.130Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -12,16 +12,16 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Cima rellena",
+          "name": "Pollo al limon",
           "description": "con guarnicion"
         },
         "dieta": {
-          "name": "Pollo",
+          "name": "Bife",
           "description": "con guarnicion"
         },
         "opcional1": {
-          "name": "Tortilla de zapallito",
-          "description": ""
+          "name": "Milanesa de soja",
+          "description": "con guarnicion"
         },
         "opcional2": {
           "name": "",
