@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:22:50.130Z",
+  "updatedAt": "2026-12-09T12:03:08.538Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -54,19 +54,19 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Suprema de pollo",
-          "description": "Con guarnicion"
+          "name": "Spaghettis con salsa a eleccion",
+          "description": ""
         },
         "dieta": {
-          "name": "Bife",
+          "name": "Suprema a la milanesa",
           "description": "con guarnición"
         },
         "opcional1": {
-          "name": "Hamburguesa de lentejas",
+          "name": "Revuelto gramajo",
           "description": ""
         },
         "opcional2": {
-          "name": "",
+          "name": "Hambuergues de lenteja",
           "description": ""
         }
       }
