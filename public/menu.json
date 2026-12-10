@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T12:03:35.060Z",
+  "updatedAt": "2026-12-10T15:22:07.128Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -75,19 +75,19 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Albondigas estofadas",
-          "description": "con guarnicion"
-        },
-        "dieta": {
-          "name": "Pollo",
+          "name": "risotto (pollo, verdeo, arroz)",
           "description": ""
         },
+        "dieta": {
+          "name": "Bife",
+          "description": "con guarnicion"
+        },
         "opcional1": {
-          "name": "Omelette de verdeo",
+          "name": "Pizza de muzarella",
           "description": ""
         },
         "opcional2": {
-          "name": "",
+          "name": "Empanada de carne",
           "description": ""
         }
       }
