@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:22:07.128Z",
+  "updatedAt": "2026-12-11T12:53:30.320Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -96,15 +96,15 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Pizza (jamon, salame, tomate, morron, huevo, papas, rucula, cebolla)",
-          "description": ""
-        },
-        "dieta": {
-          "name": "Bife",
+          "name": "Hambuerguesa casera",
           "description": "con guarnicion"
         },
+        "dieta": {
+          "name": "Pezcado al horno",
+          "description": "con vegetales"
+        },
         "opcional1": {
-          "name": "Papas a caballo",
+          "name": "Tprre de berengena",
           "description": ""
         },
         "opcional2": {
