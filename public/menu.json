@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T12:53:30.320Z",
+  "updatedAt": "2026-12-11T12:54:33.318Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -104,7 +104,7 @@
           "description": "con vegetales"
         },
         "opcional1": {
-          "name": "Tprre de berengena",
+          "name": "Torre de berengena",
           "description": ""
         },
         "opcional2": {
