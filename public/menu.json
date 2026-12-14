@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:15:11.119Z",
+  "updatedAt": "2026-12-14T17:09:06.338Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -33,12 +33,12 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Canelones con salsa bolognesa",
+          "name": "Ravioles con salsa bolognesa",
           "description": ""
         },
         "dieta": {
           "name": "Pollo al horno",
-          "description": ""
+          "description": "c/guarnicion"
         },
         "opcional1": {
           "name": "Tortilla de papas",
