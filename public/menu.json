@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:15:24.024Z",
+  "updatedAt": "2026-12-16T17:13:02.241Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -75,19 +75,19 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "risotto (pollo, verdeo, arroz)",
+          "name": "Empanadas (carne, pollo, jamon y queso /fritas)",
           "description": ""
         },
         "dieta": {
-          "name": "Bife",
-          "description": "con guarnicion"
+          "name": "Suprema a la milanesa",
+          "description": ""
         },
         "opcional1": {
-          "name": "Pizza de muzarella",
+          "name": "Hambuerguesa de lentejas",
           "description": ""
         },
         "opcional2": {
-          "name": "Empanada de carne",
+          "name": "",
           "description": ""
         }
       }
