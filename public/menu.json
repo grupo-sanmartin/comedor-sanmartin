@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:13:02.241Z",
+  "updatedAt": "2026-12-17T17:16:43.293Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -96,15 +96,15 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Hambuerguesa casera",
+          "name": "Cerdo a la parrilla",
           "description": "con guarnicion"
         },
         "dieta": {
-          "name": "Pezcado al horno",
-          "description": "con vegetales"
+          "name": "Pata y muslo a la parrilla",
+          "description": "con guarnicion"
         },
         "opcional1": {
-          "name": "Torre de berengena",
+          "name": "Papas a caballo",
           "description": ""
         },
         "opcional2": {
