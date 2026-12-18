@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T17:16:43.293Z",
+  "updatedAt": "2026-12-18T17:12:19.013Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -12,11 +12,11 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Bifecitos a la criolla",
+          "name": "Carne al horno",
           "description": "con guarnicion"
         },
         "dieta": {
-          "name": "Filet a la milanesa",
+          "name": "Pollo",
           "description": "con guarnicion"
         },
         "opcional1": {
