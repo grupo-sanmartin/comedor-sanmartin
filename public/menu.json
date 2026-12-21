@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:12:19.013Z",
+  "updatedAt": "2026-12-21T17:16:21.362Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -33,20 +33,20 @@
       "note": "",
       "items": {
         "principal": {
-          "name": "Ravioles con salsa bolognesa",
+          "name": "Lasgna con salsa bologñesa",
           "description": ""
         },
         "dieta": {
-          "name": "Pollo al horno",
-          "description": "c/guarnicion"
+          "name": "Filet a la milanesa",
+          "description": "Con guarnicion"
         },
         "opcional1": {
-          "name": "Tortilla de papas",
-          "description": ""
+          "name": "Hamburguesa casera",
+          "description": "Con guarnicion"
         },
         "opcional2": {
           "name": "Milanesa de soja",
-          "description": ""
+          "description": "Con guarnicion"
         }
       }
     },
