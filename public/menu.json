@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:16:21.362Z",
+  "updatedAt": "2026-12-21T19:10:59.420Z",
   "cafeteria": {
     "name": "Comedor Corporativo",
     "hours": "12:30 a 13:00 y 13:30 a 14:00",
@@ -20,7 +20,7 @@
           "description": "con guarnicion"
         },
         "opcional1": {
-          "name": "Omelette de puerro y quezo",
+          "name": "Omelette de puerro y queso",
           "description": ""
         },
         "opcional2": {
